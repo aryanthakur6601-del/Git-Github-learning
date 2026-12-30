@@ -1,0 +1,6 @@
+#Commands
+
+1) git init - intialized the empty git repositry 
+2) git status - it will tell us the status of on which branch , how many commits yet , nothing to commit 
+
+--Untracked Files = Git can see that a file exists inside our project directory, but Git hasn't started tracking its changes yet.
